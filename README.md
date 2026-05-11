@@ -121,31 +121,6 @@ I have participated in projects involving transport payments, business process m
 - Testing with pytest and Jest.
 - Agile workflows with Scrum and Kanban.
 
----
-
-## GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cesarveraa&show_icons=true&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarveraa&layout=compact&hide_border=true" />
-
-</div>
-
-> GitHub statistics only reflect public repositories and do not include private, client or organization work.
-
----
-
-## Recommended pinned repositories
-
-| Repository | Purpose |
-|---|---|
-| `bolmi-case-study` | Technical overview of Bolmi architecture, offline-first flows and product documentation |
-| `django-graphql-task-api` | Backend API using Django, GraphQL and Graphene |
-| `verdant-ai-dashboard` | Agricultural AI dashboard and satellite/data visualization |
-| `anpr-vehicle-recognition` | Computer vision system for vehicle plate recognition |
-| `mygestor-legal-ai` | Legaltech platform with document management and AI assistant |
-| `chaskiroute-routing-platform` | Route optimization and urban mobility prototype |
 
 ---
 
