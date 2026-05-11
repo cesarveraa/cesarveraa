@@ -11,16 +11,16 @@ Currently working on **Bolmi**, a transport/fintech platform for BLE payments, r
 
 <br/>
 
-<a href="https://TU_PORTAFOLIO_AQUI">
+<a href="https://docs.google.com/document/d/1OEx3ToyAtGWB7vRfGpsB7qOqagIjO1Pn/edit?usp=sharing&ouid=102571229625499841073&rtpof=true&sd=true">
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="https://TU_LINKEDIN_AQUI">
+<a href="www.linkedin.com/in/cesar-mateo-vera">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/Jhuly1215">
+<a href="https://github.com/cesarveraa">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://TU_APP_PLAY_STORE_AQUI">
+<a href="https://play.google.com/store/apps/details?id=app.bolmi.conductor">
   <img src="https://img.shields.io/badge/Play%20Store-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
 </a>
 
@@ -127,8 +127,8 @@ I have participated in projects involving transport payments, business process m
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jhuly1215&show_icons=true&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhuly1215&layout=compact&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=cesarveraa&show_icons=true&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarveraa&layout=compact&hide_border=true" />
 
 </div>
 
@@ -155,9 +155,9 @@ I have participated in projects involving transport payments, business process m
 |---|---|
 | Email | cesar.vera.andrade@gmail.com |
 | Location | La Paz, Bolivia |
-| Portfolio | https://TU_PORTAFOLIO_AQUI |
-| LinkedIn | https://TU_LINKEDIN_AQUI |
-| Play Store | https://TU_APP_PLAY_STORE_AQUI |
+| Portfolio | https://docs.google.com/document/d/1OEx3ToyAtGWB7vRfGpsB7qOqagIjO1Pn/edit?usp=sharing&ouid=102571229625499841073&rtpof=true&sd=true |
+| LinkedIn | www.linkedin.com/in/cesar-mateo-vera |
+| Play Store | https://play.google.com/store/apps/details?id=app.bolmi.conductor |
 
 ---
 
