@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cesar Mateo Vera Andrade
+# Cesar Vera
 
 ### Backend & Full-Stack Developer  
 ### Python · APIs · Mobile · Applied AI · Offline-First Systems
