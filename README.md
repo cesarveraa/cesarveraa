@@ -14,7 +14,7 @@ Currently working on **Bolmi**, a transport/fintech platform for BLE payments, r
 <a href="https://docs.google.com/document/d/1OEx3ToyAtGWB7vRfGpsB7qOqagIjO1Pn/edit?usp=sharing&ouid=102571229625499841073&rtpof=true&sd=true">
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="www.linkedin.com/in/cesar-mateo-vera">
+<a href="https://linkedin.com/in/cesar-mateo-vera">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/cesarveraa">
