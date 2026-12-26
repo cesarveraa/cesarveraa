@@ -5,7 +5,6 @@ Ingeniero de Sistemas en La Paz, Bolivia. Hago sistemas completos: la base de da
 - **Sistemas para empresas:** ventas, inventario, compras, contabilidad y citas, con usuarios, permisos y reportes.
 - **Transporte y pagos:** trabajo en [**Bolmi**](https://www.bolmi.app), una app de rutas de transporte público. Hago su backend con Django y GraphQL, y sus apps con React Native.
 - **Inteligencia artificial aplicada:** programas que leen placas, reconocen plantas o verifican rostros en una foto, y asistentes que responden con datos reales.
-- **Dispositivos:** sensores con ESP32 y teléfonos que se comunican por Bluetooth.
 
 También escribo las pruebas y dejo cada proyecto listo para instalar, con Docker y GitHub Actions.
 
