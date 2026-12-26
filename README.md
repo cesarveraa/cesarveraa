@@ -1,8 +1,13 @@
 # Hola, soy Cesar Vera
 
-Ingeniero de Sistemas en La Paz, Bolivia. Hago backend con Python, y también las aplicaciones web y móviles que lo usan.
+Ingeniero de Sistemas en La Paz, Bolivia. Hago sistemas completos: la base de datos, el servidor y la aplicación web o móvil que los usa. Mi fuerte es el backend con Python.
 
-Trabajo en [**Bolmi**](https://www.bolmi.app), una app de rutas de transporte público. Hago su backend con Django y GraphQL, y sus apps con React Native. Me gustan los problemas de la ciudad: cómo llegar, cómo pagar un pasaje sin internet, qué está pasando en tu zona.
+- **Sistemas para empresas:** ventas, inventario, compras, contabilidad y citas, con usuarios, permisos y reportes.
+- **Transporte y pagos:** trabajo en [**Bolmi**](https://www.bolmi.app), una app de rutas de transporte público. Hago su backend con Django y GraphQL, y sus apps con React Native.
+- **Inteligencia artificial aplicada:** programas que leen placas, reconocen plantas o verifican rostros en una foto, y asistentes que responden con datos reales.
+- **Dispositivos:** sensores con ESP32 y teléfonos que se comunican por Bluetooth.
+
+También escribo las pruebas y dejo cada proyecto listo para instalar, con Docker y GitHub Actions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cesar-mateo-vera) [![Correo](https://img.shields.io/badge/Correo-B3261E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesar.vera.andrade@gmail.com) [![App del conductor de Bolmi en Google Play](https://img.shields.io/badge/Bolmi_en_Google_Play-1B7F4B?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.bolmi.conductor)
 
@@ -33,10 +38,10 @@ Trabajo en [**Bolmi**](https://www.bolmi.app), una app de rutas de transporte p�
       <p><code>FastAPI</code> <code>Next.js</code></p>
     </td>
     <td valign="top">
-      <a href="https://github.com/cesarveraa/audi-disc-app"><img src="img/audi-disc.jpg" alt="Audi Disc: análisis de ventas"></a>
-      <h3><a href="https://github.com/cesarveraa/audi-disc-app">Audi Disc</a></h3>
-      <p>Punto de venta, inventario, reportes y catálogo de una tienda, con app Android.</p>
-      <p><code>FastAPI</code> <code>Firebase</code> <code>React</code></p>
+      <a href="https://github.com/ChristianMendozaa/ezto"><img src="img/ezto.jpg" alt="EzTo: panel de un gimnasio con miembros, ingresos y accesos"></a>
+      <h3><a href="https://github.com/ChristianMendozaa/ezto">EzTo</a></h3>
+      <p>Plataforma para gimnasios: miembros, clases, pagos, accesos y tienda, con un servicio para cada área. En equipo.</p>
+      <p><code>FastAPI</code> <code>Keycloak</code> <code>Docker</code> <code>Next.js</code></p>
     </td>
   </tr>
   <tr>
@@ -55,7 +60,7 @@ Trabajo en [**Bolmi**](https://www.bolmi.app), una app de rutas de transporte p�
   </tr>
 </table>
 
-También hice en equipo [**EzTo**](https://github.com/ChristianMendozaa/ezto), una plataforma para gimnasios con servicios en FastAPI, Keycloak y Docker (trabajé en la tienda, las compras y los proveedores), y [**True Audit**](https://github.com/ChristianMendozaa/true-audit), una herramienta para auditorías de sistemas (trabajé en los informes en PDF y Excel, y en las pruebas).
+También hice en equipo [**EzView**](https://github.com/cesarveraa/ezview), un brazalete con sensores y una cámara que corrigen el curl de bíceps, y [**True Audit**](https://github.com/cesarveraa/true-audit), una herramienta para auditorías de sistemas con informes en PDF y Excel.
 
 ## Ábrelos en el navegador
 
@@ -78,6 +83,13 @@ Sin instalar nada ni crear una cuenta.
 <summary><b>In English</b></summary>
 <br>
 
-Systems engineer based in La Paz, Bolivia. I build backends in Python, along with the web and mobile apps that use them. I'm currently working on [Bolmi](https://www.bolmi.app), a public transport routes app: its Django and GraphQL backend, and its React Native apps. Most READMEs here are in Spanish; the demos above run in your browser.
+Systems engineer based in La Paz, Bolivia. I build complete systems: the database, the server and the web or mobile app on top of them. My strength is backend development with Python.
+
+- **Business software:** sales, inventory, purchasing, accounting and appointments, with users, permissions and reports.
+- **Transport and payments:** I work on [Bolmi](https://www.bolmi.app), a public transport routes app: its Django and GraphQL backend, and its React Native apps.
+- **Applied AI:** programs that read licence plates, recognise plants or verify faces in a photo, and assistants that answer with real data.
+- **Devices:** ESP32 sensors and phones that talk to each other over Bluetooth.
+
+I also write the tests and leave each project ready to install, with Docker and GitHub Actions. Most READMEs here are in Spanish; the demos above run in your browser.
 
 </details>
