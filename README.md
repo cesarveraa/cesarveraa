@@ -8,7 +8,7 @@ Ingeniero de Sistemas en La Paz, Bolivia. Hago sistemas completos: la base de da
 
 También escribo las pruebas y dejo cada proyecto listo para instalar, con Docker y GitHub Actions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cesar-mateo-vera) [![Correo](https://img.shields.io/badge/Correo-B3261E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesar.vera.andrade@gmail.com) [![App del conductor de Bolmi en Google Play](https://img.shields.io/badge/Bolmi_en_Google_Play-1B7F4B?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.bolmi.conductor)
+[![Portafolio](https://img.shields.io/badge/Portafolio-0B2545?style=for-the-badge)](https://cesarveraa.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cesar-mateo-vera) [![Correo](https://img.shields.io/badge/Correo-B3261E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesar.vera.andrade@gmail.com) [![App del conductor de Bolmi en Google Play](https://img.shields.io/badge/Bolmi_en_Google_Play-1B7F4B?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.bolmi.conductor)
 
 ![Python, Django, FastAPI, GraphQL, PostgreSQL, Firebase, Docker, React, Next.js, TypeScript, Flutter y PyTorch](https://skillicons.dev/icons?i=python,django,fastapi,graphql,postgres,firebase,docker,react,nextjs,ts,flutter,pytorch)
 
@@ -37,10 +37,10 @@ También escribo las pruebas y dejo cada proyecto listo para instalar, con Docke
       <p><code>FastAPI</code> <code>Next.js</code></p>
     </td>
     <td valign="top">
-      <a href="https://github.com/ChristianMendozaa/ezto"><img src="img/ezto.jpg" alt="EzTo: panel de un gimnasio con miembros, ingresos y accesos"></a>
-      <h3><a href="https://github.com/ChristianMendozaa/ezto">EzTo</a></h3>
-      <p>Plataforma para gimnasios: miembros, clases, pagos, accesos y tienda, con un servicio para cada área. En equipo.</p>
-      <p><code>FastAPI</code> <code>Keycloak</code> <code>Docker</code> <code>Next.js</code></p>
+      <a href="https://github.com/cesarveraa/ezto"><img src="img/ezto.jpg" alt="EzTo: panel de un gimnasio con miembros, ingresos y accesos"></a>
+      <h3><a href="https://github.com/cesarveraa/ezto">EzTo</a></h3>
+      <p>Sistema para gimnasios: miembros, clases, pagos, tienda y entrada con tarjeta NFC. App Android, web y cuatro servicios. En equipo.</p>
+      <p><code>FastAPI</code> <code>Next.js</code> <code>Flutter</code> <code>Docker</code></p>
     </td>
   </tr>
   <tr>
@@ -65,10 +65,13 @@ También hice en equipo [**EzView**](https://github.com/cesarveraa/ezview), un b
 
 Sin instalar nada ni crear una cuenta.
 
-| [Husmow](https://cesarveraa.github.io/husmow/) | [Alerto](https://cesarveraa.github.io/alerto/) | [Graph-Maker](https://cesarveraa.github.io/Grafos_DM/) | [Nodo.js](https://cesarveraa.github.io/ADA_project/) | [Rompecabezas](https://cesarveraa.github.io/rompecabezas/) |
-| :---: | :---: | :---: | :---: | :---: |
-| [![Husmow](img/demo-husmow.jpg)](https://cesarveraa.github.io/husmow/) | [![Alerto](img/demo-alerto.jpg)](https://cesarveraa.github.io/alerto/) | [![Graph-Maker](img/demo-graph-maker.jpg)](https://cesarveraa.github.io/Grafos_DM/) | [![Nodo.js](img/demo-nodo.jpg)](https://cesarveraa.github.io/ADA_project/) | [![Rompecabezas](img/demo-rompecabezas.jpg)](https://cesarveraa.github.io/rompecabezas/) |
-| Mascotas perdidas, con carteles y mapa | Avisos entre vecinos que vencen solos | Dibuja un grafo y resuelve el transporte | Dijkstra, Kruskal y más, paso a paso | Juega contra la IA o pide la solución |
+| [EzTo](https://cesarveraa.github.io/ezto/) | [True Audit](https://cesarveraa.github.io/true-audit/) | [Husmow](https://cesarveraa.github.io/husmow/) | [Alerto](https://cesarveraa.github.io/alerto/) |
+| :---: | :---: | :---: | :---: |
+| [![EzTo](img/demo-ezto.jpg)](https://cesarveraa.github.io/ezto/) | [![True Audit](img/demo-true-audit.jpg)](https://cesarveraa.github.io/true-audit/) | [![Husmow](img/demo-husmow.jpg)](https://cesarveraa.github.io/husmow/) | [![Alerto](img/demo-alerto.jpg)](https://cesarveraa.github.io/alerto/) |
+| Un gimnasio inventado, para entrar como dueña, recepción o miembro | Dibuja una auditoría y descarga su informe | Mascotas perdidas, con carteles y mapa | Avisos entre vecinos que vencen solos |
+| **[NeuroCheck](https://cesarveraa.github.io/neurocheck-compassionate-care/)** | **[Nodo.js](https://cesarveraa.github.io/ADA_project/)** | **[Graph-Maker](https://cesarveraa.github.io/Grafos_DM/)** | **[Rompecabezas](https://cesarveraa.github.io/rompecabezas/)** |
+| [![NeuroCheck](img/demo-neurocheck.jpg)](https://cesarveraa.github.io/neurocheck-compassionate-care/) | [![Nodo.js](img/demo-nodo.jpg)](https://cesarveraa.github.io/ADA_project/) | [![Graph-Maker](img/demo-graph-maker.jpg)](https://cesarveraa.github.io/Grafos_DM/) | [![Rompecabezas](img/demo-rompecabezas.jpg)](https://cesarveraa.github.io/rompecabezas/) |
+| Prueba corta de memoria y atención, en español y aymara | Dijkstra, Kruskal y más, paso a paso | Dibuja un grafo y resuelve el transporte | Juega contra la IA o pide la solución |
 
 ## Reconocimientos
 
@@ -87,8 +90,7 @@ Systems engineer based in La Paz, Bolivia. I build complete systems: the databas
 - **Business software:** sales, inventory, purchasing, accounting and appointments, with users, permissions and reports.
 - **Transport and payments:** I work on [Bolmi](https://www.bolmi.app), a public transport routes app: its Django and GraphQL backend, and its React Native apps.
 - **Applied AI:** programs that read licence plates, recognise plants or verify faces in a photo, and assistants that answer with real data.
-- **Devices:** ESP32 sensors and phones that talk to each other over Bluetooth.
 
-I also write the tests and leave each project ready to install, with Docker and GitHub Actions. Most READMEs here are in Spanish; the demos above run in your browser.
+I also write the tests and leave each project ready to install, with Docker and GitHub Actions. Most READMEs here are in Spanish; the demos above run in your browser. My [portfolio](https://cesarveraa.github.io/en/) is also in English.
 
 </details>
