@@ -59,7 +59,7 @@ También escribo las pruebas y dejo cada proyecto listo para instalar, con Docke
   </tr>
 </table>
 
-También hice en equipo [**EzView**](https://github.com/cesarveraa/ezview), un brazalete con sensores y una cámara que corrigen el curl de bíceps, y [**True Audit**](https://github.com/cesarveraa/true-audit), una herramienta para auditorías de sistemas con informes en PDF y Excel.
+También hice [**Verdant**](https://cesarveraa.github.io/verdant-plantas/), un diario para plantas de casa que avisa de plagas y de riego de más, sobre una idea que tuvimos con Jhulianna Tarqui. Y en equipo, [**EzView**](https://github.com/cesarveraa/ezview), un brazalete con sensores y una cámara que corrigen el curl de bíceps, y [**True Audit**](https://github.com/cesarveraa/true-audit), una herramienta para auditorías de sistemas con informes en PDF y Excel.
 
 ## Ábrelos en el navegador
 
