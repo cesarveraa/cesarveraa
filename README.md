@@ -51,10 +51,10 @@ También escribo las pruebas y dejo cada proyecto listo para instalar, con Docke
       <p><code>Python</code> <code>PyTorch</code></p>
     </td>
     <td valign="top">
-      <a href="https://github.com/cesarveraa/greenfield-verdant"><img src="img/verdant.jpg" alt="Greenfield Verdant: focos de calor, riesgos de un área y asistente"></a>
+      <a href="https://github.com/cesarveraa/greenfield-verdant"><img src="img/verdant.jpg" alt="Greenfield Verdant: avisos de hoy, una parcela de papa y la ficha del tizón"></a>
       <h3><a href="https://github.com/cesarveraa/greenfield-verdant">Greenfield Verdant</a></h3>
-      <p>Riesgos agrícolas de una parcela con datos satelitales de la NASA y un asistente. En equipo. 🥉 3.er lugar en Llama Impact Pan-LATAM.</p>
-      <p><code>Flutter</code> <code>Python</code> <code>Llama</code></p>
+      <p>Avisos de helada, sequía y fuego para tu parcela, y un cuaderno que funciona sin internet. 🥉 3.er lugar en Llama Impact Pan-LATAM.</p>
+      <p><code>Flutter</code> <code>FastAPI</code></p>
     </td>
   </tr>
 </table>
